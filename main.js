@@ -19,7 +19,6 @@ bookMarkForm.onsubmit = (e)=>{
 const disblaysites = ()=>{
     const result = sites.map((student,index)=>{
         return `<tr>
-        <td>${index}</td>
         <td>${student.studentId}</td>
         <td>${student.studentName}</td>
         <td>${student.major}</td>
